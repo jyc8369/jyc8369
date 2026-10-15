@@ -15,3 +15,9 @@ Long-term direction: **DevOps · Systems Engineering**
 ### [Read the detailed profile →](./ABOUT.md)
 
 </div>
+
+## License and content rights
+
+The original software source code in `scripts/` and `.github/workflows/` is available under the [MIT License](LICENSE).
+
+Personal profile text and biographical content in `README.md`, `ABOUT.md`, and other profile documents, together with rendered/profile graphics in `assets/profile/`, are **excluded from the MIT License** and remain Copyright (c) 2026 jyc8369. All rights reserved unless separately stated. The MIT License does not grant permission to reuse these writings or illustrations. Third-party names, marks, and logos remain the property of their respective owners.
