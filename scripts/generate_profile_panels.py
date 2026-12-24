@@ -8,14 +8,12 @@ THEMES = {
     'dark': {
         'outer':'#070B12','bg':'#0D1117','bar':'#080E19','border':'#26344D','card':'#101723','card2':'#0B1320',
         'title':'#F2F6FF','body':'#D8E1F0','muted':'#8290A8','faint':'#5D6B82',
-        'a0':'#C4B5FD','a1':'#67E8F9','a2':'#4ADE80','a3':'#F9A8D4','a4':'#FBBF24',
-        'grid':'#26344D'
+        'a0':'#C4B5FD','a1':'#67E8F9','a2':'#4ADE80','a3':'#F9A8D4','a4':'#FBBF24'
     },
     'light': {
         'outer':'#F6F8FA','bg':'#FFFFFF','bar':'#F0F3F7','border':'#D0D7E2','card':'#F6F8FA','card2':'#FFFFFF',
         'title':'#1F2328','body':'#24292F','muted':'#6E7781','faint':'#8A949F',
-        'a0':'#8250DF','a1':'#0969DA','a2':'#1A7F37','a3':'#BF3989','a4':'#9A6700',
-        'grid':'#D8DEE8'
+        'a0':'#8250DF','a1':'#0969DA','a2':'#1A7F37','a3':'#BF3989','a4':'#9A6700'
     },
 }
 
@@ -77,43 +75,6 @@ def card(x,y,w,h,c,accent,title,body_lines, title_size=17, body_size=14, stripe=
         s+=f'      <text x="{tx}" y="{h-24}" fill="{c["muted"]}" font-size="13">{escape(footer)}</text>\n'
     s+='    </g>\n'
     return s
-
-
-def about(theme):
-    c=THEMES[theme]; h=700
-    s=start_svg(1200,h,'About jyc8369',c,'jyc8369@github: ~/profile $ cat about.txt')
-    s+='    <text x="70" y="142" fill="%s" font-size="36" font-weight="700">I build software around friction I can actually see.</text>\n' % c['title']
-    s+=multiline_text(70,184,[
-        'I start from repetitive, inconvenient, or unnecessarily complicated workflows.',
-        'Then I turn that friction into focused tools and small services I can actually use.'
-    ],c['body'],16,27)
-    s+=card(70,265,515,165,c,c['a0'],'01 · Notice real friction',[
-        'Start from a concrete inconvenience, not a feature list.',
-        'Look for repetition, confusing steps, and wasted time.'
-    ], footer='Problem first · features second')
-    s+=card(615,265,515,165,c,c['a1'],'02 · Build a usable fix',[
-        'Keep the scope small enough to understand,',
-        'but complete enough to be useful in practice.'
-    ], footer='Utilities · developer tools · automation')
-    s+=f'''    <g transform="translate(70 460)">
-      <rect width="1060" height="150" rx="20" fill="{c['card']}" stroke="{c['border']}"/>
-      <rect x="20" y="20" width="8" height="110" rx="4" fill="{c['a2']}"/>
-      <text x="52" y="43" fill="{c['a2']}" font-size="17" font-weight="700">03 · Learn from operation</text>
-      <text x="52" y="78" fill="{c['body']}" font-size="14"><tspan x="52" dy="0">Deploy what I build and learn what becomes difficult once software leaves localhost.</tspan><tspan x="52" dy="24">Failures become feedback for the next design, deployment, and operational decision.</tspan></text>
-      <g transform="translate(720 34)">
-        <rect width="280" height="32" rx="16" fill="{c['card2']}" stroke="{c['a2']}"/>
-        <text x="140" y="21" text-anchor="middle" fill="{c['a2']}" font-size="13" font-weight="700">DEVOPS</text>
-        <rect y="42" width="280" height="32" rx="16" fill="{c['card2']}" stroke="{c['a1']}"/>
-        <text x="140" y="63" text-anchor="middle" fill="{c['a1']}" font-size="13" font-weight="700">SYSTEMS ENGINEERING</text>
-        <rect y="84" width="280" height="32" rx="16" fill="{c['card2']}" stroke="{c['a4']}"/>
-        <text x="140" y="105" text-anchor="middle" fill="{c['a4']}" font-size="13" font-weight="700">RELIABILITY</text>
-      </g>
-    </g>
-'''
-    s+=multiline_text(70,650,[
-        'Long-term goal: connect development decisions with reliable system operation and real user needs.'
-    ],c['muted'],14,24)
-    return s+end_svg()
 
 
 def values(theme):
@@ -249,7 +210,7 @@ def stack(theme):
 '''
     return s+end_svg()
 
-GENERATORS={'about':about,'values':values,'lifecycle':lifecycle,'projects':projects,'stack':stack}
+GENERATORS={'values':values,'lifecycle':lifecycle,'projects':projects,'stack':stack}
 for name,fn in GENERATORS.items():
     for theme in THEMES:
         path=OUT/f'{name}-{theme}.svg'
