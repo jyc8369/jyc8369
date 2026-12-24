@@ -213,17 +213,18 @@ def stack(theme):
     ],c['body'],16,27)
     s+='    <text x="70" y="272" fill="%s" font-size="14" font-weight="700">LANGUAGES</text>\n' % c['muted']
     langs=[
-        (70,295,c['a0'],'Python','Automation · desktop utilities · API integrations'),
-        (70,390,c['a1'],'TypeScript','VS Code extensions · developer tooling'),
-        (70,485,c['a2'],'JavaScript · Shell','Web utilities · system and workflow automation'),
-        (70,580,c['a3'],'HTML / CSS','Simple web interfaces · supporting UIs'),
+        (70,295,c['a0'],'Python','Automation · scripting · API integrations'),
+        (70,375,c['a1'],'TypeScript','Developer tooling · web projects'),
+        (70,455,c['a2'],'JavaScript · Shell','Web utilities · system and workflow automation'),
+        (70,535,c['a3'],'HTML / CSS','Simple web interfaces · supporting UIs'),
+        (70,615,c['a4'],'Rust','MCP server and HTTP API'),
     ]
     for x,y,a,name,desc in langs:
         s+=f'''    <g transform="translate({x} {y})">
-      <rect width="500" height="78" rx="18" fill="{c['card']}" stroke="{c['border']}"/>
-      <rect x="20" y="18" width="8" height="42" rx="4" fill="{a}"/>
-      <text x="52" y="34" fill="{a}" font-size="17" font-weight="700">{escape(name)}</text>
-      <text x="52" y="58" fill="{c['body']}" font-size="13">{escape(desc)}</text>
+      <rect width="500" height="72" rx="18" fill="{c['card']}" stroke="{c['border']}"/>
+      <rect x="20" y="15" width="8" height="42" rx="4" fill="{a}"/>
+      <text x="52" y="31" fill="{a}" font-size="17" font-weight="700">{escape(name)}</text>
+      <text x="52" y="55" fill="{c['body']}" font-size="13">{escape(desc)}</text>
     </g>
 '''
     s+='    <text x="630" y="272" fill="%s" font-size="14" font-weight="700">DIRECTION · DEVOPS / SYSTEMS ENGINEERING</text>\n' % c['muted']

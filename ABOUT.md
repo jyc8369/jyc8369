@@ -103,10 +103,11 @@ Programming languages are tools for building the things I need today. DevOps and
 
 **Languages I currently use**
 
-- **Python** — Automation, desktop utilities, and API integrations.
-- **TypeScript** — VS Code extensions and developer tooling.
+- **Python** — Automation, scripting, and API integrations.
+- **TypeScript** — Developer tooling and web projects.
 - **JavaScript / Shell** — Web utilities, system tasks, and workflow automation.
 - **HTML / CSS** — Simple web interfaces and supporting UIs.
+- **Rust** — MCP server and HTTP API.
 
 **Current focus areas**
 
