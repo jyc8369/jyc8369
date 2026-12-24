@@ -177,7 +177,7 @@ def projects(theme):
     s=start_svg(1200,h,'Featured projects',c,'jyc8369@github: ~/profile $ ls featured-projects')
     s+=multiline_text(70,138,['Projects built around problems','I actually wanted to solve'],c['title'],34,42,'700')
     s+=multiline_text(70,238,[
-        'Each project starts from a concrete inconvenience, then becomes a tool, extension,',
+        'Each project starts from a concrete inconvenience, then becomes a tool, service,',
         'or experiment that can be used in practice rather than remaining only an idea.'
     ],c['body'],16,27)
     items=[
@@ -185,18 +185,18 @@ def projects(theme):
             'Translates Minecraft mod language files with Gemini,',
             'then rebuilds a translated copy of the mod package.'
         ],'Python · Gemini API · automation'),
-        (620,330,c['a1'],'Codex Multi Login',[
-            'A VS Code extension for managing multiple Codex',
-            'accounts and switching between them more easily.'
-        ],'TypeScript · VS Code · developer tooling'),
-        (70,555,c['a2'],'Icon Bundler',[
-            'Converts source images into Windows ICO and macOS',
-            'ICNS files for application packaging.'
-        ],'Python · desktop utility · packaging'),
-        (620,555,c['a3'],'Cost Aware Agent Router',[
-            'Routes reasoning-heavy work to stronger available',
-            'agents while keeping deterministic execution local.'
-        ],'Codex plugin · agent routing · local execution'),
+        (620,330,c['a1'],'Server Status',[
+            'An HTTP API that reports host-wide CPU usage and',
+            'operating-system uptime, with health checks.'
+        ],'Rust · HTTP API · Debian package'),
+        (70,555,c['a2'],'MCP SSH',[
+            'An MCP server that opens persistent SSH shell',
+            'sessions and checks server keys before use.'
+        ],'Rust · MCP · password and private-key auth'),
+        (620,555,c['a3'],'Website Status',[
+            'A public page that shows whether my services are up,',
+            'with CPU usage and uptime, refreshed every 30 seconds.'
+        ],'Public page · CPU and uptime · auto refresh'),
     ]
     for x,y,a,title,lines,footer in items:
         s+=card(x,y,510,185,c,a,title,lines,title_size=16,body_size=14,footer=footer)

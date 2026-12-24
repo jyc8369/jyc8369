@@ -79,12 +79,12 @@ The areas I am currently exploring through this process include **CI/CD, Linux, 
 <details>
 <summary><strong>Read this section as text</strong></summary>
 
-These are representative projects built around problems I actually wanted to solve. Each project starts from a concrete inconvenience and becomes a tool, extension, or experiment that can be used in practice.
+These are representative projects built around problems I actually wanted to solve. Each project starts from a concrete inconvenience and becomes a tool, service, or experiment that can be used in practice.
 
-- **[Minecraft Mod Translator Gemini](https://github.com/jyc8369/Minecraft_Mod_Translator_Gemini)** — Translates Minecraft mod language files with Gemini and rebuilds a translated copy of the mod package. Built with Python and the Gemini API.
-- **[Codex Multi Login](https://github.com/jyc8369/Codex_Multi_Login)** — A VS Code extension for managing multiple Codex accounts and switching between them more easily. Built with TypeScript and the VS Code extension platform.
-- **[Icon Bundler](https://github.com/jyc8369/Icon_Bundler)** — Converts source images into Windows ICO and macOS ICNS files for application packaging. Built as a focused Python desktop utility.
-- **[Cost Aware Agent Router](https://github.com/jyc8369/Cost_Aware_Agent_Router)** — Routes reasoning-heavy work to stronger available agents while keeping deterministic execution local. Built as a Codex plugin around agent routing and local execution.
+- **[Minecraft Mod Translator Gemini](https://github.com/airis080229/Minecraft_Mod_Translator_Gemini)** — Translates Minecraft mod language files with Gemini and rebuilds a translated copy of the mod package. Built with Python and the Gemini API.
+- **[Server Status](https://github.com/jyc8369/Server_Status)** — An HTTP API that reports host-wide CPU usage and operating-system uptime, with separate liveness and readiness checks. Built with Rust and available as a Debian package.
+- **[MCP SSH](https://github.com/jyc8369/MCP_SSH)** — An MCP server that opens persistent SSH shell sessions, supports password and private-key authentication, and rejects unknown or changed server keys. Built with Rust.
+- **[Website Status](https://github.com/jyc8369/Website_Status)** — A public page that shows the current status of the services behind [status.jyc8369.dev](https://status.jyc8369.dev), including CPU usage and uptime, and refreshes every 30 seconds.
 
 </details>
 
