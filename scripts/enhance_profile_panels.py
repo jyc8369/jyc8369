@@ -162,7 +162,7 @@ def animate_about(root: ET.Element) -> None:
         scan.set("opacity", ".58")
         animate = ET.SubElement(scan, q("animate"))
         animate.set("attributeName", "x")
-        animate.set("values", "-130;1060")
+        animate.set("values", "17;913")
         animate.set("dur", "10s")
         animate.set("repeatCount", "indefinite")
         animate.set("calcMode", "linear")

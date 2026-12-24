@@ -363,7 +363,7 @@
       >
         <animate
           attributeName="x"
-          values="-130;1060"
+          values="17;913"
           dur="10s"
           repeatCount="indefinite"
           calcMode="linear"
