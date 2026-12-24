@@ -13,7 +13,7 @@ THEMES = {
     'light': {
         'outer': '#F6F8FA', 'bg': '#FFFFFF', 'bar': '#F0F3F7', 'border': '#D0D7E2',
         'card': '#F6F8FA', 'card2': '#FFFFFF', 'title': '#1F2328', 'body': '#24292F',
-        'muted': '#6E7781', 'a0': '#8250DF', 'a1': '#0969DA',
+        'muted': '#59636E', 'a0': '#8250DF', 'a1': '#0969DA',
         'a2': '#1A7F37', 'a4': '#9A6700',
     },
 }

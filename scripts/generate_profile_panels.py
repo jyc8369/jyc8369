@@ -7,12 +7,12 @@ OUT.mkdir(parents=True, exist_ok=True)
 THEMES = {
     'dark': {
         'outer':'#070B12','bg':'#0D1117','bar':'#080E19','border':'#26344D','card':'#101723','card2':'#0B1320',
-        'title':'#F2F6FF','body':'#D8E1F0','muted':'#8290A8','faint':'#5D6B82',
+        'title':'#F2F6FF','body':'#D8E1F0','muted':'#8290A8','faint':'#8290A8',
         'a0':'#C4B5FD','a1':'#67E8F9','a2':'#4ADE80','a3':'#F9A8D4','a4':'#FBBF24'
     },
     'light': {
         'outer':'#F6F8FA','bg':'#FFFFFF','bar':'#F0F3F7','border':'#D0D7E2','card':'#F6F8FA','card2':'#FFFFFF',
-        'title':'#1F2328','body':'#24292F','muted':'#6E7781','faint':'#8A949F',
+        'title':'#1F2328','body':'#24292F','muted':'#59636E','faint':'#66707B',
         'a0':'#8250DF','a1':'#0969DA','a2':'#1A7F37','a3':'#BF3989','a4':'#9A6700'
     },
 }

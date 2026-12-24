@@ -51,7 +51,7 @@
     x="600"
     y="51"
     text-anchor="middle"
-    fill="#6E7781"
+    fill="#59636E"
     font-size="14"
     font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">jyc8369@github: ~/profile $ ./operate</text>
   <rect
@@ -347,7 +347,7 @@
     <text
       x="70"
       y="665"
-      fill="#6E7781"
+      fill="#59636E"
       font-size="14"
       font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',sans-serif">CI/CD · Linux · Containers · Networking · Observability · Reliability</text>
   </g>

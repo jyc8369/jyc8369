@@ -51,7 +51,7 @@
     x="600"
     y="51"
     text-anchor="middle"
-    fill="#6E7781"
+    fill="#59636E"
     font-size="14"
     font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">jyc8369@github: ~/profile $ ls featured-projects</text>
   <rect
@@ -118,7 +118,7 @@
       <text
         x="52"
         y="161"
-        fill="#6E7781"
+        fill="#59636E"
         font-size="13"
         font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">Python · Gemini API · automation</text>
       <circle cx="474" cy="34" r="4" fill="#8250DF">
@@ -187,7 +187,7 @@
       <text
         x="52"
         y="161"
-        fill="#6E7781"
+        fill="#59636E"
         font-size="13"
         font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">Rust · HTTP API · Debian package</text>
       <circle cx="474" cy="34" r="4" fill="#0969DA">
@@ -256,7 +256,7 @@
       <text
         x="52"
         y="161"
-        fill="#6E7781"
+        fill="#59636E"
         font-size="13"
         font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">Rust · MCP · password and private-key auth</text>
       <circle cx="474" cy="34" r="4" fill="#1A7F37">
@@ -325,7 +325,7 @@
       <text
         x="52"
         y="161"
-        fill="#6E7781"
+        fill="#59636E"
         font-size="13"
         font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">Public page · CPU and uptime · auto refresh</text>
       <circle cx="474" cy="34" r="4" fill="#BF3989">
